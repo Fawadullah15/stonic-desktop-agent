@@ -1,0 +1,33 @@
+{
+  "name": "stonic-desktop-reborn",
+  "version": "1.0.0",
+  "description": "High-fidelity autonomous AI desktop assistant reproducing Stonic AI",
+  "main": "src/main/index.cjs",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build:renderer": "vite build",
+    "start": "electron .",
+    "app": "node scripts/start-app.cjs",
+    "package": "node scripts/package-app.cjs",
+    "benchmark": "node tests/benchmark/run-benchmark.js",
+    "test": "node --test tests/**/*.test.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.9",
+    "clsx": "^2.1.1",
+    "lucide-react": "^0.469.0",
+    "react": "^19.0.0",
+    "react-dom": "^19.0.0",
+    "react-markdown": "^9.0.3",
+    "tailwind-merge": "^2.6.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.4",
+    "autoprefixer": "^10.4.20",
+    "electron": "^33.2.1",
+    "postcss": "^8.4.49",
+    "tailwindcss": "^3.4.17",
+    "vite": "^6.0.7"
+  }
+}
